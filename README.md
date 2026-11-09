@@ -1,4 +1,4 @@
-<!-- ================== PROFILE HEADER ================== -->
+ <!-- ================== PROFILE HEADER ================== -->
 <p align="center">
   <img src="img/banner2.jpeg" alt="Rakib Hossen - Software Developer" style="width: 100%; object-fit: cover;" />
 </p>
@@ -6,7 +6,7 @@
 <h1 align="center">Rakib Hossen</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=720&lines=Software+Developer;Backend+%26+Web+Systems+Developer;Python+%7C+Flask+%7C+TypeScript+%7C+React;Building+Real-World+Software+Systems;Computer+Science+Student;Founder+at+RooTcore6" alt="Typing animation showing Rakib Hossen's software development roles and technologies" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=720&lines=Software+Developer;Backend+%26+Web+Systems+Developer;Python+%7C+Flask+%7C+Node.js+%7C+Express.js;Building+Real-World+Software+Systems;Computer+Science+Student;Founder+at+RooTcore6" alt="Typing animation showing Rakib Hossen's software development roles and technologies" />
 </p>
 
 <p align="center">
@@ -36,10 +36,12 @@ const aboutMe = {
     fullName: "Rakib Hossen",
     department: "Computer Science",
     institute: "Jashore Govt. Polytechnic Institute",
-    language: ["JavaScript","TypeScript","Python","C","HTML","MySQL","Sqlite3"],
-    frameworksAndLibraries: ["React","Tailwind","Bootstrap","Flask"]
+    language: ["JavaScript", "TypeScript", "Python", "C", "HTML", "MySQL", "Sqlite3"],
+    frameworksAndLibraries: ["React", "Tailwind", "Bootstrap", "Flask", "Express.js", "Node.js"],
+    authentication: ["JWT"]
 }
 ```
+
 <hr/>
 
 <!-- ================== TECHNICAL SKILLS ================== -->
@@ -48,13 +50,13 @@ const aboutMe = {
 <h3 align="center">Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=typescript,Node.js,javascript,python,html,css,java,c" alt="TypeScript, JavaScript, Python, HTML, CSS, Java and C" />
+  <img src="https://skillicons.dev/icons?i=typescript,javascript,python,html,css,java,c" alt="TypeScript, JavaScript, Python, HTML, CSS, Java and C" />
 </p>
 
 <h3 align="center">Frameworks & Libraries</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flask,bootstrap" alt="React, Tailwind CSS, Flask and Bootstrap" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flask,bootstrap,nodejs,express" alt="React, Next.js, Tailwind CSS, Flask, Bootstrap, Node.js and Express.js" />
 </p>
 
 <h3 align="center">Tools & Technologies</h3>
@@ -66,11 +68,10 @@ const aboutMe = {
 <h3 align="center">Core Areas</h3>
 
 <p align="center">
-  Backend Development · REST APIs · CRUD · Authentication · Database Integration · Web Applications · Application Logic · Full-Stack Development
+  Backend Development · REST APIs · CRUD · Authentication · JWT · Database Integration · Web Applications · Application Logic · Full-Stack Development
 </p>
 
 <hr/>
-
 
 <!-- ================== GITHUB STATISTICS ================== -->
 <h2 align="center">GitHub Contributions & Statistics</h2>
@@ -88,14 +89,14 @@ const aboutMe = {
     alt="Rakib Hossen GitHub profile summary"
   />
 </p>
-<hr/>
 
+<hr/>
 
 <!-- ================== DEVELOPER MODE ================== -->
 <h2 align="center">Developer Mode</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2500&pause=700&color=2E9EF7&center=true&vCenter=true&width=900&lines=%3E+Initializing+developer+environment...;%3E+Loading+Python+%2B+Flask...;%3E+Building+REST+APIs...;%3E+Designing+reliable+software+systems...;%3E+Debugging+logic+%26+solving+problems...;%3E+Learning+TypeScript+%2B+React...;%3E+Writing+clean+and+maintainable+code...;%3E+Status%3A+Always+learning.+Always+building." alt="Animated developer terminal showing Rakib Hossen's programming workflow" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2500&pause=700&color=2E9EF7&center=true&vCenter=true&width=900&lines=%3E+Initializing+developer+environment...;%3E+Loading+Python+%2B+Flask...;%3E+Building+REST+APIs+with+Node.js+%2B+Express.js...;%3E+Implementing+JWT+Authentication...;%3E+Designing+reliable+software+systems...;%3E+Debugging+logic+%26+solving+problems...;%3E+Learning+TypeScript+%2B+React...;%3E+Writing+clean+and+maintainable+code...;%3E+Status%3A+Always+learning.+Always+building" alt="Animated developer terminal showing Rakib Hossen's programming workflow" />
 </p>
 
 <p align="center">
@@ -163,7 +164,7 @@ const aboutMe = {
 <h2 align="center">Engineering Interests</h2>
 
 <p align="center">
-  Backend Engineering · REST API Development · Authentication · Database Systems · Software Architecture · Full-Stack Applications · Problem Solving · System Design
+  Backend Engineering · Node.js · Express.js · REST API Development · Authentication · JWT · Database Systems · Software Architecture · Full-Stack Applications · Problem Solving · System Design
 </p>
 
 <hr/>
@@ -227,5 +228,5 @@ const aboutMe = {
 <hr/>
 
 <p align="center">
-  <sub>Rakib Hossen · Software Developer · Python · Flask · TypeScript · React</sub>
+  <sub>Rakib Hossen · Software Developer · Python · Flask · Node.js · Express.js · JWT · TypeScript · React</sub>
 </p>
