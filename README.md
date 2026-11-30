@@ -54,29 +54,45 @@ I am a Computer Science student and full stack developer with a strong interest 
 
 ---
 
-## Typical Architecture
-
-The structure I use for most full stack products:
+## Life & Goal Journey
 
 ```mermaid
-flowchart LR
-    A["Client<br/>Next.js, React, Tailwind CSS"] -->|HTTPS / JSON| B["REST API<br/>Node.js, Express.js"]
-    B --> C{"Auth Layer<br/>JWT, role checks"}
-    C -->|Authorized| D[("Database<br/>MongoDB, SQL")]
-    B -->|Checkout sessions| E["Stripe"]
-    C -->|Rejected| F["401 / 403 response"]
+flowchart TD
+    A["Curiosity<br/>Exploring Technology"] --> B["Learning<br/>Programming Fundamentals"]
+    B --> C["Education<br/>Computer Science at Polytechnic"]
+    C --> D["Building<br/>Real-world Projects"]
+    D --> E["Collaboration<br/>Learning with Others"]
+    E --> F["Career Goal<br/>Skilled Software Engineer"]
+    F --> G["Future Vision<br/>Building Impactful Software"]
+
+    class A,B learning
+    class C education
+    class D,E growth
+    class F,G goal
+
+    classDef learning fill:#2563eb,color:#fff,stroke:#1d4ed8
+    classDef education fill:#0891b2,color:#fff,stroke:#0e7490
+    classDef growth fill:#7c3aed,color:#fff,stroke:#6d28d9
+    classDef goal fill:#16a34a,color:#fff,stroke:#15803d
 ```
 
-### Development Workflow
+### Education & Development Journey
 
 ```mermaid
 flowchart LR
-    P["Plan<br/>Requirements and data model"] --> D["Design<br/>API contract and UI"]
-    D --> B["Build<br/>Backend and frontend"]
-    B --> T["Test<br/>Postman and manual QA"]
-    T --> R["Release<br/>Vercel deployment"]
-    R --> I["Iterate<br/>Feedback and refactor"]
-    I --> P
+    A["SSC<br/>Vocational Education"] --> B["Diploma in Engineering<br/>Computer Science & Technology"]
+    B --> C["Programming Fundamentals<br/>JavaScript · Python · C · Java"]
+    C --> D["Web Development<br/>React · Next.js · Node.js"]
+    D --> E["Backend Engineering<br/>APIs · Authentication · Databases"]
+    E --> F["Career Goal<br/>Software Engineer"]
+
+    class A,B education
+    class C,D,E learning
+    class F goal
+
+    classDef education fill:#2563eb,color:#fff,stroke:#1d4ed8
+    classDef learning fill:#0891b2,color:#fff,stroke:#0e7490
+    classDef goal fill:#16a34a,color:#fff,stroke:#15803d
 ```
 
 ---
