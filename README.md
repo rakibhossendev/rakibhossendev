@@ -1,232 +1,260 @@
- <!-- ================== PROFILE HEADER ================== -->
+<!-- ================== PROFILE HEADER ================== -->
+
 <p align="center">
-  <img src="img/banner2.jpeg" alt="Rakib Hossen - Software Developer" style="width: 100%; object-fit: cover;" />
+  <img src="img/banner2.jpeg" alt="Rakib Hossen - Software Developer" width="100%" />
 </p>
 
 <h1 align="center">Rakib Hossen</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=720&lines=Software+Developer;Backend+%26+Web+Systems+Developer;Python+%7C+Flask+%7C+Node.js+%7C+Express.js;Building+Real-World+Software+Systems;Computer+Science+Student;Founder+at+RooTcore6" alt="Typing animation showing Rakib Hossen's software development roles and technologies" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Full+Stack+Web+Developer;Backend+Engineering+Focus;REST+APIs+%7C+Authentication+%7C+Payments;Building+Production-Ready+Software" alt="Typing animation" />
 </p>
 
 <p align="center">
-  Software Developer and Computer Science student, focused on backend engineering, web systems, APIs, and building practical software applications.
+  <a href="https://rakibhossendev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-3B82F6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/rakibhossendev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/rakibhossendev"><img src="https://komarev.com/ghpvc/?username=rakibhossendev&label=Profile%20Views&color=3B82F6&style=for-the-badge" alt="Profile views" /></a>
 </p>
+
+---
+
+## About
 
 <p align="center">
-  <a href="https://rakibhossendev.netlify.app" target="_blank">Portfolio</a> ·
-  <a href="mailto:rakibhossendev.com@gmail.com">Email</a> ·
-  <a href="https://wa.me/8801828315879" target="_blank">WhatsApp</a> ·
-  <a href="https://www.linkedin.com/in/rakibhossendev" target="_blank">LinkedIn</a> ·
-  <a href="https://www.facebook.com/rakibhossendev" target="_blank">Facebook</a>
+  <img src="img/about-me.svg" alt="Animated summary of Rakib Hossen: education, languages, frameworks, authentication and payments" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rakibhossendev&label=Profile%20Views&color=2E9EF7&style=flat" alt="Rakib Hossen GitHub profile view counter" />
-  <img src="https://img.shields.io/github/followers/rakibhossendev?label=Followers&style=flat&color=2E9EF7" alt="Rakib Hossen GitHub followers count" />
-</p>
+I am a Computer Science student and full stack developer with a strong interest in backend engineering. I build complete web products, from database schema and REST API design to authentication, role-based access control and payment flows, and ship them to production.
 
-<hr/>
+- Focus: backend engineering, API design, authentication and authorization, software architecture
+- Experience: role-based systems, Stripe Checkout integration, PDF data extraction, responsive dashboards
+- Team: co-building software with my student-led team, **RooTcore6**
+- Open to: remote developer opportunities and collaboration on real-world products
 
-<!-- ================== ABOUT ================== -->
-<h2 align="center">About Me</h2>
+---
 
-```javascript
-const aboutMe = {
-    fullName: "Rakib Hossen",
-    department: "Computer Science",
-    institute: "Jashore Govt. Polytechnic Institute",
-    language: ["JavaScript", "TypeScript", "Python", "C", "HTML", "MySQL", "Sqlite3"],
-    frameworksAndLibraries: ["React", "Tailwind", "Bootstrap", "Flask", "Express.js", "Node.js"],
-    authentication: ["JWT"]
-}
-```
+## Engineering Focus
 
-<hr/>
-
-<!-- ================== TECHNICAL SKILLS ================== -->
-<h2 align="center">Technical Skills</h2>
-
-<h3 align="center">Languages</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=typescript,javascript,python,html,css,java,c" alt="TypeScript, JavaScript, Python, HTML, CSS, Java and C" />
-</p>
-
-<h3 align="center">Frameworks & Libraries</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flask,bootstrap,nodejs,express" alt="React, Next.js, Tailwind CSS, Flask, Bootstrap, Node.js and Express.js" />
-</p>
-
-<h3 align="center">Tools & Technologies</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,android,windows" alt="Git, GitHub, Visual Studio Code, Linux, Android and Windows" />
-</p>
-
-<h3 align="center">Core Areas</h3>
-
-<p align="center">
-  Backend Development · REST APIs · CRUD · Authentication · JWT · Database Integration · Web Applications · Application Logic · Full-Stack Development
-</p>
-
-<hr/>
-
-<!-- ================== GITHUB STATISTICS ================== -->
-<h2 align="center">GitHub Contributions & Statistics</h2>
-
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=rakibhossendev&theme=radical&hide_border=true"
-    alt="Rakib Hossen GitHub contribution streak"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rakibhossendev&theme=radical"
-    alt="Rakib Hossen GitHub profile summary"
-  />
-</p>
-
-<hr/>
-
-<!-- ================== DEVELOPER MODE ================== -->
-<h2 align="center">Developer Mode</h2>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2500&pause=700&color=2E9EF7&center=true&vCenter=true&width=900&lines=%3E+Initializing+developer+environment...;%3E+Loading+Python+%2B+Flask...;%3E+Building+REST+APIs+with+Node.js+%2B+Express.js...;%3E+Implementing+JWT+Authentication...;%3E+Designing+reliable+software+systems...;%3E+Debugging+logic+%26+solving+problems...;%3E+Learning+TypeScript+%2B+React...;%3E+Writing+clean+and+maintainable+code...;%3E+Status%3A+Always+learning.+Always+building" alt="Animated developer terminal showing Rakib Hossen's programming workflow" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E293B&height=2&section=header" alt="Developer section divider" />
-</p>
-
-<hr/>
-
-<!-- ================== FEATURED PROJECTS ================== -->
-<h2 align="center">Featured Projects</h2>
-
-<table align="center">
+<table align="center" width="100%">
   <tr>
-    <th>Project</th>
-    <th>Description</th>
-    <th>Live</th>
-  </tr>
-  <tr>
-    <td><b>Result Management System</b></td>
-    <td>A role-based academic management system for managing students, results, attendance, CGPA data, and academic workflows.</td>
-    <td align="center">
-      <a href="https://polytechnic-result-management-system.onrender.com" target="_blank">View</a>
+    <td width="33%" valign="top">
+      <b>API Design</b><br/><br/>
+      Clean REST contracts, consistent error handling, validation at the boundary and predictable resource modeling.
     </td>
-  </tr>
-  <tr>
-    <td><b>Attendance Management System</b></td>
-    <td>A web-based attendance management application built with Flask for managing student attendance and academic records.</td>
-    <td align="center">
-      <a href="https://smartattendencesystemrakib.netlify.app" target="_blank">View</a>
+    <td width="33%" valign="top">
+      <b>Security</b><br/><br/>
+      JWT-based authentication, role-based access control and server-side authorization checks on every protected route.
     </td>
-  </tr>
-  <tr>
-    <td><b>Cricket Match Control System</b></td>
-    <td>A responsive web application for controlling cricket matches, scoring, and match-related data.</td>
-    <td align="center">
-      <a href="https://cricketematchcontrol.netlify.app/" target="_blank">View</a>
-    </td>
-  </tr>
-  <tr>
-    <td><b>AlfiC E-commerce</b></td>
-    <td>A full-stack e-commerce application developed for a cake business, including product and order management workflows.</td>
-    <td align="center">
-      <a href="https://alfic.onrender.com" target="_blank">View</a>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Blog Posting Platform</b></td>
-    <td>A web platform where users can create, publish, and read articles through a structured web application.</td>
-    <td align="center">
-      <a href="https://rootcore6.onrender.com" target="_blank">View</a>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Personal Portfolio</b></td>
-    <td>A personal developer portfolio showcasing projects, technical skills, and development experience.</td>
-    <td align="center">
-      <a href="https://rakibhossendev.netlify.app/" target="_blank">View</a>
+    <td width="33%" valign="top">
+      <b>Product Delivery</b><br/><br/>
+      Responsive interfaces, deployed live demos and maintainable code organized for long-term iteration.
     </td>
   </tr>
 </table>
 
-<hr/>
+---
 
-<!-- ================== ENGINEERING INTERESTS ================== -->
-<h2 align="center">Engineering Interests</h2>
+## Typical Architecture
 
-<p align="center">
-  Backend Engineering · Node.js · Express.js · REST API Development · Authentication · JWT · Database Systems · Software Architecture · Full-Stack Applications · Problem Solving · System Design
+The structure I use for most full stack products:
+
+```mermaid
+flowchart LR
+    A["Client<br/>Next.js, React, Tailwind CSS"] -->|HTTPS / JSON| B["REST API<br/>Node.js, Express.js"]
+    B --> C{"Auth Layer<br/>JWT, role checks"}
+    C -->|Authorized| D[("Database<br/>MongoDB, SQL")]
+    B -->|Checkout sessions| E["Stripe"]
+    C -->|Rejected| F["401 / 403 response"]
+```
+
+### Development Workflow
+
+```mermaid
+flowchart LR
+    P["Plan<br/>Requirements and data model"] --> D["Design<br/>API contract and UI"]
+    D --> B["Build<br/>Backend and frontend"]
+    B --> T["Test<br/>Postman and manual QA"]
+    T --> R["Release<br/>Vercel deployment"]
+    R --> I["Iterate<br/>Feedback and refactor"]
+    I --> P
+```
+
+---
+
+## Skills and Technologies
+
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">Category</th>
+      <th align="center">Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><b>Languages</b></td>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=js,ts,python,c,java,mysql&perline=6" alt="Languages" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Frameworks and Libraries</b></td>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=react,next,tailwind,bootstrap,flask,nodejs,express&perline=7" alt="Frameworks and libraries" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Databases</b></td>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&perline=3" alt="Databases" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Authentication</b></td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Payments</b></td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Tools and Platforms</b></td>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,windows&perline=6" alt="Tools and platforms" />
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+## Featured Projects
+
+### Equipment Rental Platform
+
+<p>
+  <a href="https://equipment-rental-platform-ochre.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-3B82F6?style=for-the-badge" alt="Live demo" /></a>
+  <a href="https://github.com/rakibhossendev/equipment-rental-platform"><img src="https://img.shields.io/badge/GitHub-Client%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 </p>
 
-<hr/>
+A full stack rental marketplace that connects equipment owners with customers. Users browse equipment, manage bookings and pay through an integrated checkout.
 
-<!-- ================== STARTUP ================== -->
-<h2 align="center">Startup & Team</h2>
+- Role-based access control for Admin, Owner and Customer
+- Equipment listing, search, filtering and management
+- Booking workflow with status management
+- Administrator approval of equipment listings
+- Customer favorites and rental dashboards
+- Stripe Checkout for online payments
 
-<p align="center">
-  <img src="img/rt6.png" alt="RooTcore6 startup logo" style="width: 220px;" />
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat&logo=stripe&logoColor=white" alt="Stripe" />
 </p>
 
-<h3 align="center">RooTcore6</h3>
+---
+
+### Result Management System
+
+<p>
+  <a href="https://result-management-system-theta.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-3B82F6?style=for-the-badge" alt="Live demo" /></a>
+  <a href="https://github.com/rakibhossendev/Result_Management_System"><img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
+</p>
+
+A role-based academic result platform that simplifies result processing, student management and institutional workflows.
+
+- Dashboards and access control for Admin, Principal, Teacher and Student
+- PDF-based CGPA result extraction and student record processing
+- Role-specific functionality and academic data handling
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+</p>
+
+---
+
+### Social Event Management
+
+<p>
+  <a href="https://social-event-management-red.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Visit%20Project-3B82F6?style=for-the-badge" alt="Live demo" /></a>
+</p>
+
+A web application for creating social events, discovering community activities and managing participation.
+
+- Create and manage events
+- Explore and join available events
+- Authenticated user interactions
+- Integrated frontend and backend architecture
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Better%20Auth-000000?style=flat" alt="Better Auth" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+</p>
+
+---
+
+### More Projects
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <b>Bangla News</b><br/>
+      A Bangla news platform for convenient content discovery.<br/><br/>
+      <a href="https://bangla-news-ebon.vercel.app/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <b>Bazar Dor</b><br/>
+      A Bengali market price application built with Next.js, React, Tailwind CSS, MongoDB and Better Auth.<br/><br/>
+      <a href="https://bazardor-json.vercel.app/">Live demo</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## GitHub Statistics
 
 <p align="center">
-  Student-led software initiative
+  <img src="https://github-readme-stats.vercel.app/api?username=rakibhossendev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="180" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakibhossendev&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top languages" />
 </p>
 
 <p align="center">
-  RooTcore6 is a student-led software initiative founded by six students. We are currently focused on learning, building real-world projects, improving our technical skills, and developing stronger teamwork and problem-solving abilities.
+  <img src="https://streak-stats.demolab.com?user=rakibhossendev&theme=tokyonight&hide_border=true" width="80%" alt="Contribution streak" />
 </p>
 
 <p align="center">
-  Our approach is simple: learn continuously, build consistently, and gradually move toward professional software development.
+  <img src="https://raw.githubusercontent.com/rakibhossendev/rakibhossendev/output/github-contribution-grid-snake.svg" alt="Contribution graph animation" width="100%" />
 </p>
 
-<hr/>
+---
 
-<!-- ================== CONTACT ================== -->
-<h2 align="center">Let's Connect</h2>
+## RooTcore6
 
 <p align="center">
-  <a href="mailto:rakibhossendev.com@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-rakibhossendev.com%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Rakib Hossen" />
-  </a>
+  <img src="https://img.shields.io/badge/RooTcore6-Software%20Development-3B82F6?style=for-the-badge" alt="RooTcore6" />
 </p>
 
-<p align="center">
-  <a href="https://wa.me/8801828315879" target="_blank">
-    <img src="https://img.shields.io/badge/WhatsApp-%2B880%201828%20315879-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message Rakib Hossen on WhatsApp" />
-  </a>
-</p>
+RooTcore6 is a student-led software team focused on building practical software, exploring new technologies and raising our engineering standards through collaboration and code review.
+
+---
 
 <p align="center">
-  <a href="https://rakibhossendev.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-rakibhossendev.netlify.app-2E9EF7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Rakib Hossen portfolio" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/rakibhossendev" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-rakibhossendev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Rakib Hossen on LinkedIn" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.facebook.com/rakibhossendev" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-rakibhossendev-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Follow Rakib Hossen on Facebook" />
-  </a>
-</p>
-
-<hr/>
-
-<p align="center">
-  <sub>Rakib Hossen · Software Developer · Python · Flask · Node.js · Express.js · JWT · TypeScript · React</sub>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Thanks+for+visiting.;Let%27s+build+something+reliable." alt="Footer animation" />
 </p>
