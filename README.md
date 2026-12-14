@@ -76,10 +76,10 @@ I am a Computer Science student and full stack developer with a strong interest 
     </tr>
     <tr>
       <td align="center"><b>Databases</b></td>
-      <td align="center">
-        <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite&perline=3" alt="Databases" />
-      </td>
-    </tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,sqlite&perline=4" alt="Databases" />
+    </td>
+   </tr>
     <tr>
       <td align="center"><b>Authentication</b></td>
       <td align="center">
