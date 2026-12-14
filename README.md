@@ -86,12 +86,13 @@ I am a Computer Science student and full stack developer with a strong interest 
         <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
       </td>
     </tr>
-    <tr>
-      <td align="center"><b>Payments</b></td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
-      </td>
-    </tr>
+   <tr>
+  <td align="center"><b>Payments</b></td>
+  <td align="center">
+    <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
+    <img src="https://img.shields.io/badge/SSLCommerz-28A745?style=for-the-badge&logoColor=white" alt="SSLCommerz" />
+  </td>
+</tr>
     <tr>
       <td align="center"><b>Tools and Platforms</b></td>
       <td align="center">
