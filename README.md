@@ -1,7 +1,7 @@
 <!-- ================== PROFILE HEADER ================== -->
 
 <p align="center">
-  <img src="img/banner2.jpeg" alt="Rakib Hossen - Software Developer" width="100%" />
+  <img src="img/full-stack.png" alt="Rakib Hossen - Software Developer" width="100%" />
 </p>
 
 <h1 align="center">Rakib Hossen</h1>
